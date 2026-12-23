@@ -1,6 +1,6 @@
 # Architecture & Repository Overview
 
-This document provides a complete structural map of the **`Quantum_Annealing`** repository: its file layout, Jupyter notebook composition, execution architecture, runtime dependency snapshot, and Git history.
+This document provides a complete structural map of the **`quantum-annealing-tsp-benchmark`** repository: its file layout, Jupyter notebook composition, execution architecture, runtime dependency snapshot, and Git history.
 
 ---
 
@@ -9,7 +9,7 @@ This document provides a complete structural map of the **`Quantum_Annealing`** 
 The entire executable implementation lives inside a single Google Colab notebook ([`QCS_Project_Manish_Yash.ipynb`](../QCS_Project_Manish_Yash.ipynb)), accompanied by its MIT license and this documentation suite:
 
 ```text
-Quantum_Annealing/
+quantum-annealing-tsp-benchmark/
 ├── README.md                         # High-level project showcase and documentation index
 ├── LICENSE                           # MIT License (Copyright 2024 Manish Gayen)
 ├── QCS_Project_Manish_Yash.ipynb     # Self-contained Colab notebook (156,422 bytes; 3 code cells)

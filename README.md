@@ -108,7 +108,7 @@ jupyter notebook QCS_Project_Manish_Yash.ipynb
 ## Repository Structure
 
 ```text
-Quantum_Annealing/
+quantum-annealing-tsp-benchmark/
 ├── README.md                         # Project overview & showcase (this file)
 ├── LICENSE                           # MIT License (Copyright 2024 Manish Gayen)
 ├── QCS_Project_Manish_Yash.ipynb     # Original Google Colab notebook (3 cells, untouched)
